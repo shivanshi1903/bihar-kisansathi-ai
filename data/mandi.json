@@ -1,0 +1,55 @@
+{
+ "demo": true,
+ "source": "Sample values for layout only. Connect AGMARKNET for real prices.",
+ "date": "Sample",
+ "rows": [
+  {
+   "market": "Patna (Mithapur)",
+   "district": "Patna",
+   "commodity": "Wheat",
+   "min": 2200,
+   "modal": 2350,
+   "max": 2480
+  },
+  {
+   "market": "Gaya",
+   "district": "Gaya",
+   "commodity": "Rice",
+   "min": 2000,
+   "modal": 2150,
+   "max": 2300
+  },
+  {
+   "market": "Muzaffarpur",
+   "district": "Muzaffarpur",
+   "commodity": "Maize",
+   "min": 1900,
+   "modal": 2050,
+   "max": 2200
+  },
+  {
+   "market": "Bhagalpur",
+   "district": "Bhagalpur",
+   "commodity": "Lentil",
+   "min": 5600,
+   "modal": 5900,
+   "max": 6200
+  },
+  {
+   "market": "Patna (Mithapur)",
+   "district": "Patna",
+   "commodity": "Potato",
+   "min": 1000,
+   "modal": 1200,
+   "max": 1400
+  },
+  {
+   "market": "Purnia",
+   "district": "Purnia",
+   "commodity": "Maize",
+   "min": 1850,
+   "modal": 2000,
+   "max": 2150
+  }
+ ]
+}

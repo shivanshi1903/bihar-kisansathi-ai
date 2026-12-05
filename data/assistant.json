@@ -1,0 +1,122 @@
+{
+ "welcome": "Hello! I am the KisanSathi assistant. Ask me about crops, irrigation, pests, weather, mandi prices or schemes.",
+ "mode": "Knowledge-base mode: answers come from the local file data/assistant.json. For AI-generated answers, connect a server-side API. Never put API keys in the browser.",
+ "chips": [
+  "When to sow wheat?",
+  "How much water does rice need?",
+  "How to control pests?",
+  "Which schemes can I apply for?",
+  "How to store grain?"
+ ],
+ "fallback": "I do not have a ready answer for that. Try the Farming Tools, or confirm with your local Krishi Vigyan Kendra.",
+ "insights": [
+  "Check soil moisture by hand before every irrigation instead of watering on a fixed day.",
+  "Scout your field weekly. Early detection of pests is cheaper to manage.",
+  "Compare mandi prices in two nearby markets before you sell."
+ ],
+ "notices": [
+  "Add your district in Profile to personalise tools."
+ ],
+ "topics": [
+  {
+   "keys": [
+    "wheat",
+    "sow"
+   ],
+   "answer": "Wheat in Bihar is usually sown in November to December. See the Crop Planner for dataset yields by district.",
+   "link": {
+    "label": "Open Crop Planner",
+    "path": "/crop-planner"
+   }
+  },
+  {
+   "keys": [
+    "water",
+    "irrigat",
+    "rice",
+    "paddy"
+   ],
+   "answer": "Water need depends on crop, soil and stage. Use JalRakshak for a weekly estimate.",
+   "link": {
+    "label": "Open JalRakshak",
+    "path": "/smart-irrigation"
+   }
+  },
+  {
+   "keys": [
+    "pest",
+    "insect",
+    "borer",
+    "aphid"
+   ],
+   "answer": "Scout weekly, remove affected plants and use chemicals only as advised by your local agriculture office.",
+   "link": {
+    "label": "Open PestGuard",
+    "path": "/pest-management"
+   }
+  },
+  {
+   "keys": [
+    "scheme",
+    "subsidy",
+    "insurance",
+    "loan",
+    "kisan"
+   ],
+   "answer": "See the Government Schemes page for official links and document checklists. Eligibility is decided on the official portal.",
+   "link": {
+    "label": "Open Schemes",
+    "path": "/bihar-government-schemes"
+   }
+  },
+  {
+   "keys": [
+    "store",
+    "storage",
+    "grain"
+   ],
+   "answer": "Dry grain well, use clean airtight containers, and keep them off the floor and away from moisture.",
+   "link": {
+    "label": "Open Harvest & Storage",
+    "path": "/harvest-management"
+   }
+  },
+  {
+   "keys": [
+    "price",
+    "mandi",
+    "sell"
+   ],
+   "answer": "Compare prices across nearby mandis before selling. Open MandiMitra to search.",
+   "link": {
+    "label": "Open MandiMitra",
+    "path": "/mandi-prices"
+   }
+  },
+  {
+   "keys": [
+    "disease",
+    "leaf",
+    "spot",
+    "blight"
+   ],
+   "answer": "Browse common disease symptoms and prevention tips in FasalDoctor AI. For a firm diagnosis, show the plant to an agriculture expert.",
+   "link": {
+    "label": "Open FasalDoctor AI",
+    "path": "/disease-detection"
+   }
+  },
+  {
+   "keys": [
+    "profit",
+    "cost",
+    "income"
+   ],
+   "answer": "Use the Profit Calculator to estimate revenue, cost and profit from your own inputs.",
+   "link": {
+    "label": "Open Calculator",
+    "path": "/profit-calculator"
+   }
+  }
+ ]
+}

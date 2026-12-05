@@ -1,0 +1,186 @@
+{
+ "note": "Typical ranges for general guidance. Confirm with your local Krishi Vigyan Kendra or Bihar Agriculture Department.",
+ "soil": {
+  "Sandy": 1.25,
+  "Loam": 1.0,
+  "Clay": 0.85
+ },
+ "crops": [
+  {
+   "name": "Rice",
+   "aliases": [
+    "Paddy"
+   ],
+   "season": "Kharif",
+   "sowing": "June to July",
+   "days": "110-150",
+   "mmWeek": 50,
+   "harvest": "October to November",
+   "signs": "Grains turn golden and most panicles are mature",
+   "storage": "Dry grain well, store in clean airtight bins away from moisture",
+   "pests": [
+    {
+     "name": "Stem borer",
+     "symptoms": "Dead central shoots in young plants, white empty panicles later",
+     "management": "Remove affected tillers, use pheromone traps, consult an expert before spraying"
+    },
+    {
+     "name": "Brown planthopper",
+     "symptoms": "Circular yellow-brown patches that dry out",
+     "management": "Avoid excess nitrogen, drain the field periodically, use recommended products only"
+    }
+   ],
+   "diseases": [
+    {
+     "name": "Blast",
+     "symptoms": "Spindle-shaped spots with grey centres on leaves",
+     "prevention": "Use resistant varieties, avoid excess nitrogen, keep field clean"
+    },
+    {
+     "name": "Bacterial leaf blight",
+     "symptoms": "Yellowing and drying from leaf tips",
+     "prevention": "Use healthy seed, balanced fertiliser, drain standing water"
+    }
+   ]
+  },
+  {
+   "name": "Wheat",
+   "aliases": [],
+   "season": "Rabi",
+   "sowing": "November to December",
+   "days": "110-130",
+   "mmWeek": 30,
+   "harvest": "March to April",
+   "signs": "Straw turns yellow and grains are hard",
+   "storage": "Store at low moisture in clean bags or bins, protect from rats and insects",
+   "pests": [
+    {
+     "name": "Aphids",
+     "symptoms": "Clusters of small insects on leaves and ear heads",
+     "management": "Monitor weekly, encourage natural predators, spray only if the count is high"
+    },
+    {
+     "name": "Termites",
+     "symptoms": "Wilting patches with roots eaten",
+     "management": "Use well-rotted manure and treated seed as advised locally"
+    }
+   ],
+   "diseases": [
+    {
+     "name": "Yellow rust",
+     "symptoms": "Yellow stripes of powder on leaves",
+     "prevention": "Choose resistant varieties and scout early in cool humid weather"
+    },
+    {
+     "name": "Leaf blight",
+     "symptoms": "Brown oval spots on leaves",
+     "prevention": "Use certified seed and rotate crops"
+    }
+   ]
+  },
+  {
+   "name": "Maize",
+   "aliases": [
+    "Corn"
+   ],
+   "season": "Kharif and Rabi",
+   "sowing": "June to July or October to November",
+   "days": "90-120",
+   "mmWeek": 30,
+   "harvest": "Roughly 3 to 4 months after sowing",
+   "signs": "Husks dry and grains are hard",
+   "storage": "Dry cobs well before shelling, store grain at low moisture",
+   "pests": [
+    {
+     "name": "Fall armyworm",
+     "symptoms": "Ragged leaf holes and frass in the whorl",
+     "management": "Scout early, hand-pick egg masses, follow agriculture department advice on products"
+    }
+   ],
+   "diseases": [
+    {
+     "name": "Turcicum leaf blight",
+     "symptoms": "Long grey-green cigar-shaped lesions",
+     "prevention": "Use tolerant hybrids and crop rotation"
+    }
+   ]
+  },
+  {
+   "name": "Lentil",
+   "aliases": [
+    "Masur"
+   ],
+   "season": "Rabi",
+   "sowing": "October to November",
+   "days": "100-130",
+   "mmWeek": 15,
+   "harvest": "February to March",
+   "signs": "Pods turn brown and plants yellow",
+   "storage": "Dry thoroughly, store in airtight containers to limit weevils",
+   "pests": [
+    {
+     "name": "Pod borer",
+     "symptoms": "Holes in pods and damaged seeds",
+     "management": "Use pheromone traps and scout at flowering"
+    }
+   ],
+   "diseases": [
+    {
+     "name": "Wilt",
+     "symptoms": "Yellowing and drooping of plants",
+     "prevention": "Treat seed, avoid waterlogging, rotate crops"
+    }
+   ]
+  },
+  {
+   "name": "Potato",
+   "aliases": [],
+   "season": "Rabi",
+   "sowing": "October to November",
+   "days": "80-110",
+   "mmWeek": 25,
+   "harvest": "January to March",
+   "signs": "Haulms dry and skin does not peel easily",
+   "storage": "Cure tubers, store in a cool ventilated place or cold storage",
+   "pests": [
+    {
+     "name": "Aphids",
+     "symptoms": "Curled leaves and sticky residue",
+     "management": "Use healthy seed tubers and monitor for aphids"
+    }
+   ],
+   "diseases": [
+    {
+     "name": "Late blight",
+     "symptoms": "Dark water-soaked patches that spread fast in cool damp weather",
+     "prevention": "Use healthy seed, improve drainage, scout often in foggy weather"
+    }
+   ]
+  },
+  {
+   "name": "Sugarcane",
+   "aliases": [],
+   "season": "Annual",
+   "sowing": "February to March",
+   "days": "300-365",
+   "mmWeek": 40,
+   "harvest": "December to March",
+   "signs": "Lower leaves dry and juice is sweet when tested",
+   "storage": "Crush soon after cutting, sugar content falls with delay",
+   "pests": [
+    {
+     "name": "Top borer",
+     "symptoms": "Dead heart and shoot damage",
+     "management": "Remove affected shoots and use recommended control"
+    }
+   ],
+   "diseases": [
+    {
+     "name": "Red rot",
+     "symptoms": "Red internal stalk with sour smell",
+     "prevention": "Plant disease-free setts and avoid infected fields"
+    }
+   ]
+  }
+ ]
+}

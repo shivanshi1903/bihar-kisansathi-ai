@@ -1,0 +1,216 @@
+{
+  "siteName": "Bihar KisanSathi AI",
+  "siteUrl": "",
+  "liveWeather": false,
+  "datasetLabel": "IMPORTED DATA",
+  "datasetSource": "",
+  "api": {
+    "diseaseEndpoint": ""
+  },
+  "contact": {
+    "email": "",
+    "phone": ""
+  },
+  "menu": [
+    {
+      "label": "Dashboard",
+      "path": "/"
+    },
+    {
+      "label": "Farming Tools",
+      "path": "/farming-tools"
+    },
+    {
+      "label": "AI Assistant",
+      "path": "/farming-assistant"
+    },
+    {
+      "label": "Market Prices",
+      "path": "/mandi-prices"
+    },
+    {
+      "label": "Government Schemes",
+      "path": "/bihar-government-schemes"
+    },
+    {
+      "label": "Notifications",
+      "path": "/notifications"
+    },
+    {
+      "label": "Profile",
+      "path": "/profile"
+    },
+    {
+      "label": "Login",
+      "path": "/login"
+    }
+  ],
+  "hero": {
+    "title": "Smart Farming Starts Here.",
+    "text": "Your intelligent farming companion for better crop management, smarter decisions and improved productivity.",
+    "cta1": "Explore Farming Tools",
+    "cta1Path": "/farming-tools",
+    "cta2": "Ask AI Assistant",
+    "cta2Path": "/farming-assistant"
+  },
+  "footerText": "Bihar KisanSathi AI. General guidance only. Always confirm decisions with your local Krishi Vigyan Kendra or Bihar Agriculture Department.",
+  "about": [
+    "Bihar KisanSathi AI brings crop planning, irrigation, pest guidance, weather, mandi prices, government schemes and district data analytics into one simple app for Bihar farmers.",
+    "Every figure is labelled by type: OFFICIAL DATA, IMPORTED DATA, DEMO DATA, ESTIMATE or USER INPUT. Nothing here guarantees yield, profit or a diagnosis.",
+    "Farmer details you enter stay on your own device and are not sent anywhere."
+  ],
+  "routes": [
+    {
+      "id": "home",
+      "path": "/",
+      "title": "Bihar KisanSathi AI | Smart Farming Tools for Bihar",
+      "h1": "Smart Farming Starts Here.",
+      "desc": "Smart farming tools for Bihar: crop planner, irrigation, pest guidance, weather, mandi prices, schemes and district analytics.",
+      "index": true
+    },
+    {
+      "id": "tools",
+      "path": "/farming-tools",
+      "title": "Farming Tools | Bihar KisanSathi AI",
+      "h1": "Farming Tools",
+      "desc": "All Bihar KisanSathi AI tools in one place: crop planning, disease check, irrigation, pests, weather, mandi, profit and storage.",
+      "index": true
+    },
+    {
+      "id": "crop",
+      "path": "/crop-planner",
+      "title": "Crop Planner for Bihar Districts | Bihar KisanSathi AI",
+      "h1": "Crop Planner",
+      "desc": "Choose a Bihar district and see crops ranked by yield from the loaded dataset with sowing and water guidance.",
+      "index": true
+    },
+    {
+      "id": "disease",
+      "path": "/disease-detection",
+      "title": "FasalDoctor AI Disease Detection | Bihar KisanSathi AI",
+      "h1": "FasalDoctor AI: Disease Detection",
+      "desc": "Upload a crop leaf photo and browse common disease symptoms and prevention tips.",
+      "index": true
+    },
+    {
+      "id": "irrigation",
+      "path": "/smart-irrigation",
+      "title": "JalRakshak Smart Irrigation | Bihar KisanSathi AI",
+      "h1": "JalRakshak: Smart Irrigation",
+      "desc": "Estimate weekly irrigation water need by crop, soil and area.",
+      "index": true
+    },
+    {
+      "id": "pest",
+      "path": "/pest-management",
+      "title": "PestGuard Pest Management | Bihar KisanSathi AI",
+      "h1": "PestGuard: Pest Management",
+      "desc": "Common crop pests, symptoms and integrated management steps.",
+      "index": true
+    },
+    {
+      "id": "weather",
+      "path": "/weather-advisory",
+      "title": "MausamAlert Weather Advisory | Bihar KisanSathi AI",
+      "h1": "MausamAlert: Weather Advisory",
+      "desc": "District weather and farming advice. Clearly labelled demo data unless a live source is configured.",
+      "index": true
+    },
+    {
+      "id": "mandi",
+      "path": "/mandi-prices",
+      "title": "MandiMitra Mandi Prices | Bihar KisanSathi AI",
+      "h1": "MandiMitra: Mandi Prices",
+      "desc": "Search mandi prices by commodity or district. Clearly labelled demo data until AGMARKNET is connected.",
+      "index": true
+    },
+    {
+      "id": "profit",
+      "path": "/profit-calculator",
+      "title": "Farming Profit Calculator | Bihar KisanSathi AI",
+      "h1": "Profit Calculator",
+      "desc": "Estimate revenue, cost and profit for your field. Use dataset yield for your district.",
+      "index": true
+    },
+    {
+      "id": "harvest",
+      "path": "/harvest-management",
+      "title": "Harvest and Storage Guide | Bihar KisanSathi AI",
+      "h1": "Harvest & Storage",
+      "desc": "Harvest timing signs and storage tips for common Bihar crops.",
+      "index": true
+    },
+    {
+      "id": "assistant",
+      "path": "/farming-assistant",
+      "title": "AI Farming Assistant | Bihar KisanSathi AI",
+      "h1": "AI Farming Assistant",
+      "desc": "Ask farming questions and get quick guidance with suggestion chips and chat history.",
+      "index": true
+    },
+    {
+      "id": "schemes",
+      "path": "/bihar-government-schemes",
+      "title": "Bihar Government Schemes for Farmers | Bihar KisanSathi AI",
+      "h1": "Government Schemes",
+      "desc": "Official links and document checklists for farmer schemes. Always confirm eligibility on the official portal.",
+      "index": true
+    },
+    {
+      "id": "analytics",
+      "path": "/district-analytics",
+      "title": "Bihar District Analytics | Bihar KisanSathi AI",
+      "h1": "District Analytics",
+      "desc": "Explore district crop production, yield ranking, trends and season split from the loaded dataset.",
+      "index": true
+    },
+    {
+      "id": "about",
+      "path": "/about",
+      "title": "About | Bihar KisanSathi AI",
+      "h1": "About Bihar KisanSathi AI",
+      "desc": "What Bihar KisanSathi AI is, how data is labelled, and how your information is handled.",
+      "index": true
+    },
+    {
+      "id": "contact",
+      "path": "/contact",
+      "title": "Contact | Bihar KisanSathi AI",
+      "h1": "Contact",
+      "desc": "How to reach the Bihar KisanSathi AI team.",
+      "index": true
+    },
+    {
+      "id": "notifications",
+      "path": "/notifications",
+      "title": "Notifications | Bihar KisanSathi AI",
+      "h1": "Notifications",
+      "desc": "Your alerts and reminders.",
+      "index": false
+    },
+    {
+      "id": "profile",
+      "path": "/profile",
+      "title": "Profile | Bihar KisanSathi AI",
+      "h1": "My Profile",
+      "desc": "Your farm details, stored only on this device.",
+      "index": false
+    },
+    {
+      "id": "login",
+      "path": "/login",
+      "title": "Login | Bihar KisanSathi AI",
+      "h1": "Login",
+      "desc": "Log in to your Bihar KisanSathi AI account on this device.",
+      "index": false
+    },
+    {
+      "id": "signup",
+      "path": "/signup",
+      "title": "Sign Up | Bihar KisanSathi AI",
+      "h1": "Create Account",
+      "desc": "Create a Bihar KisanSathi AI account on this device.",
+      "index": false
+    }
+  ]
+}

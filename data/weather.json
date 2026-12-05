@@ -1,0 +1,187 @@
+{
+ "demo": true,
+ "source": "Sample values for layout only",
+ "districts": [
+  {
+   "name": "Patna",
+   "lat": 25.61,
+   "lon": 85.14,
+   "temp": 31,
+   "humidity": 68,
+   "wind": 9,
+   "rain": 0,
+   "forecast": [
+    {
+     "day": "Mon",
+     "hi": 33,
+     "lo": 25,
+     "rain": 0
+    },
+    {
+     "day": "Tue",
+     "hi": 32,
+     "lo": 25,
+     "rain": 6
+    },
+    {
+     "day": "Wed",
+     "hi": 30,
+     "lo": 24,
+     "rain": 22
+    },
+    {
+     "day": "Thu",
+     "hi": 31,
+     "lo": 24,
+     "rain": 4
+    },
+    {
+     "day": "Fri",
+     "hi": 33,
+     "lo": 25,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "name": "Gaya",
+   "lat": 24.79,
+   "lon": 85.0,
+   "temp": 33,
+   "humidity": 60,
+   "wind": 8,
+   "rain": 0,
+   "forecast": [
+    {
+     "day": "Mon",
+     "hi": 35,
+     "lo": 26,
+     "rain": 0
+    },
+    {
+     "day": "Tue",
+     "hi": 34,
+     "lo": 25,
+     "rain": 0
+    },
+    {
+     "day": "Wed",
+     "hi": 33,
+     "lo": 25,
+     "rain": 3
+    },
+    {
+     "day": "Thu",
+     "hi": 33,
+     "lo": 25,
+     "rain": 0
+    },
+    {
+     "day": "Fri",
+     "hi": 34,
+     "lo": 26,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "name": "Muzaffarpur",
+   "lat": 26.12,
+   "lon": 85.39,
+   "temp": 30,
+   "humidity": 72,
+   "wind": 7,
+   "rain": 2,
+   "forecast": [
+    {
+     "day": "Mon",
+     "hi": 32,
+     "lo": 25,
+     "rain": 5
+    },
+    {
+     "day": "Tue",
+     "hi": 31,
+     "lo": 24,
+     "rain": 12
+    },
+    {
+     "day": "Wed",
+     "hi": 30,
+     "lo": 24,
+     "rain": 25
+    },
+    {
+     "day": "Thu",
+     "hi": 31,
+     "lo": 24,
+     "rain": 8
+    },
+    {
+     "day": "Fri",
+     "hi": 32,
+     "lo": 25,
+     "rain": 1
+    }
+   ]
+  },
+  {
+   "name": "Bhagalpur",
+   "lat": 25.24,
+   "lon": 86.97,
+   "temp": 32,
+   "humidity": 66,
+   "wind": 10,
+   "rain": 0,
+   "forecast": [
+    {
+     "day": "Mon",
+     "hi": 34,
+     "lo": 26,
+     "rain": 0
+    },
+    {
+     "day": "Tue",
+     "hi": 33,
+     "lo": 25,
+     "rain": 2
+    },
+    {
+     "day": "Wed",
+     "hi": 32,
+     "lo": 25,
+     "rain": 10
+    },
+    {
+     "day": "Thu",
+     "hi": 32,
+     "lo": 25,
+     "rain": 0
+    },
+    {
+     "day": "Fri",
+     "hi": 33,
+     "lo": 25,
+     "rain": 0
+    }
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "rainAbove": 20,
+   "text": "Heavy rain in the forecast: delay irrigation and fertiliser, and check field drainage."
+  },
+  {
+   "rainAbove": 5,
+   "text": "Some rain expected: reduce irrigation for the days it falls."
+  },
+  {
+   "rainAbove": -1,
+   "text": "Dry spell: check soil moisture and plan irrigation."
+  }
+ ],
+ "alerts": [
+  "Sample alert: rain likely midweek (demo only)."
+ ]
+}

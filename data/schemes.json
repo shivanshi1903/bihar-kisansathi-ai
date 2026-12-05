@@ -1,0 +1,82 @@
+{
+ "note": "Summaries are general. Eligibility, benefits and dates are decided by the official portal. Check there before applying.",
+ "docsNote": "Documents commonly asked for. Confirm the exact list on the official portal.",
+ "schemes": [
+  {
+   "id": "pmkisan",
+   "name": "PM-KISAN",
+   "dept": "Government of India",
+   "about": "Income support for farmer families paid in instalments.",
+   "link": "https://pmkisan.gov.in",
+   "docs": [
+    "Aadhaar card",
+    "Bank account details",
+    "Land record details",
+    "Mobile number"
+   ]
+  },
+  {
+   "id": "pmfby",
+   "name": "PM Fasal Bima Yojana (PMFBY)",
+   "dept": "Government of India",
+   "about": "Crop insurance against listed risks.",
+   "link": "https://pmfby.gov.in",
+   "docs": [
+    "Aadhaar card",
+    "Bank account details",
+    "Land record or sowing details",
+    "Mobile number"
+   ]
+  },
+  {
+   "id": "kcc",
+   "name": "Kisan Credit Card (KCC)",
+   "dept": "Banks and Government of India",
+   "about": "Credit access for farming needs through banks.",
+   "link": "https://www.myscheme.gov.in",
+   "docs": [
+    "Aadhaar card",
+    "Land record details",
+    "Bank account details",
+    "Passport photo"
+   ]
+  },
+  {
+   "id": "shc",
+   "name": "Soil Health Card",
+   "dept": "Government of India",
+   "about": "Soil test results and nutrient guidance for your field.",
+   "link": "https://soilhealth.dac.gov.in",
+   "docs": [
+    "Farmer details",
+    "Land or plot details",
+    "Mobile number"
+   ]
+  },
+  {
+   "id": "enam",
+   "name": "e-NAM",
+   "dept": "Government of India",
+   "about": "Online trading platform linking mandis.",
+   "link": "https://enam.gov.in",
+   "docs": [
+    "Aadhaar card",
+    "Bank account details",
+    "Mobile number"
+   ]
+  },
+  {
+   "id": "bdbt",
+   "name": "Bihar Agriculture DBT Portal",
+   "dept": "Department of Agriculture, Bihar",
+   "about": "Bihar agriculture department schemes and applications.",
+   "link": "https://dbtagriculture.bihar.gov.in",
+   "docs": [
+    "Aadhaar card",
+    "Bank account details",
+    "Land record details",
+    "Mobile number"
+   ]
+  }
+ ]
+}
